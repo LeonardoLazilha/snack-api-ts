@@ -110,3 +110,9 @@ The API follows a modular and clean architecture using NestJS:
 This separation ensures the code is modular, testable, and maintainable, following NestJS best practices.
 
 
+## Tests
+
+To run the integration tests (e2e), run:
+```
+npm run test:e2e
+```
